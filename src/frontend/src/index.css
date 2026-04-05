@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Serif Display";
+  src: url("/assets/fonts/DMSerifDisplay.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Clean blue-teal primary palette for business */
+    --background: 0.98 0.005 240;
+    --foreground: 0.15 0.02 240;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.02 240;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.02 240;
+    --primary: 0.42 0.16 252;
+    --primary-foreground: 0.99 0 0;
+    --secondary: 0.93 0.02 240;
+    --secondary-foreground: 0.25 0.04 240;
+    --muted: 0.94 0.01 240;
+    --muted-foreground: 0.52 0.02 240;
+    --accent: 0.93 0.04 252;
+    --accent-foreground: 0.3 0.1 252;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.88 0.01 240;
+    --input: 0.88 0.01 240;
+    --ring: 0.42 0.16 252;
+    --success: 0.55 0.15 145;
+    --success-foreground: 0.99 0 0;
+    --chart-1: 0.55 0.18 252;
+    --chart-2: 0.6 0.12 185;
+    --chart-3: 0.65 0.14 145;
+    --chart-4: 0.7 0.16 75;
+    --chart-5: 0.65 0.2 20;
+    --sidebar: 0.25 0.04 252;
+    --sidebar-foreground: 0.92 0.01 240;
+    --sidebar-primary: 0.65 0.18 252;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.32 0.06 252;
+    --sidebar-accent-foreground: 0.92 0.01 240;
+    --sidebar-border: 0.35 0.05 252;
+    --sidebar-ring: 0.55 0.16 252;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-size: 15px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-heading;
+  }
+}
